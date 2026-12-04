@@ -1,0 +1,28 @@
+{
+  "random_mean": -500.0,
+  "episodes_trained": 400,
+  "env_steps": 44330,
+  "train_minutes": 1.3,
+  "best_validation": -69.6,
+  "best_episode": 370,
+  "val_collapses": 5,
+  "val_checkpoints": 39,
+  "eval_mean": -80.6,
+  "eval_std": 17.58976975403601,
+  "eval_success_rate": 1.0,
+  "eval_mean_steps": 80.6,
+  "config": {
+    "gamma": 0.99,
+    "lr": 0.0005,
+    "batch": 64,
+    "buffer": 50000,
+    "start": 1000,
+    "tau": 0.005,
+    "eps_start": 1.0,
+    "eps_end": 0.02,
+    "eps_decay_steps": 20000,
+    "episodes": 400,
+    "eval_every": 10,
+    "eval_episodes": 5
+  }
+}
