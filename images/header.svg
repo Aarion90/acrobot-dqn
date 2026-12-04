@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Acrobot · Double DQN">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1A1033"/><stop offset="1" stop-color="#2E1F55"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#B07AA1" stop-opacity="0.45"/><stop offset="1" stop-color="#B07AA1" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#fff" opacity="0.09"/></pattern>
+  <clipPath id="round"><rect width="1200" height="320" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#dots)"/>
+  <circle cx="970" cy="160.0" r="230" fill="url(#glow)"><animate attributeName="r" values="210;245;210" dur="6s" repeatCount="indefinite"/></circle>
+  <rect x="0" y="0" width="10" height="320" fill="#B07AA1"/>
+  <g transform="translate(760,0)">
+  <line x1="60" y1="40" x2="360" y2="40" stroke="#7CE38B" stroke-width="3" stroke-dasharray="12 8"/>
+  <text x="360" y="30" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#7CE38B">goal</text>
+  <rect x="150" y="166" width="120" height="10" rx="5" fill="#C9D6E8" opacity="0.5"/>
+  <g transform="translate(210,170)">
+    <g><animateTransform attributeName="transform" type="rotate" values="0;35;-45;80;-70;140;180;180;0" keyTimes="0;0.12;0.25;0.38;0.5;0.62;0.72;0.86;1" dur="7s" repeatCount="indefinite"/>
+      <line x1="0" y1="0" x2="0" y2="65" stroke="#C792EA" stroke-width="13" stroke-linecap="round"/>
+      <g transform="translate(0,65)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-40;60;-50;70;-20;0;0;0" keyTimes="0;0.12;0.25;0.38;0.5;0.62;0.72;0.86;1" dur="7s" repeatCount="indefinite"/>
+          <line x1="0" y1="0" x2="0" y2="65" stroke="#8EC5FF" stroke-width="11" stroke-linecap="round"/>
+          <circle cx="0" cy="65" r="9" fill="#FFD166"/>
+        </g>
+        <circle r="7" fill="#fff"/>
+      </g>
+    </g>
+    <circle r="8" fill="#fff"/>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.72;0.76;0.86;0.9" dur="7s" repeatCount="indefinite"/>
+    <text x="210" y="22" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#FFD166">+ reward ★</text></g>
+  <text x="210" y="300" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#E3C8FF">Q(s, a) ← r + γ · Q′(s′, argmax Q)</text></g>
+  <g><animate attributeName="opacity" from="0" to="1" dur="0.8s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="-30 0" to="0 0" dur="0.8s" fill="freeze"/>
+    <text x="58" y="126.0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="800" fill="#fff">Acrobot · Double DQN</text>
+    <text x="60" y="164.0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#D6E2F0">Reinforcement learning from scratch in PyTorch · Gymnasium</text>
+  </g>
+  <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.545;1" dur="1.1s" fill="freeze"/><rect x="60" y="200.0" width="129" height="34" rx="17" fill="#B07AA1" opacity="0.95"/><text x="125" y="222.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">100% success</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.615;1" dur="1.3s" fill="freeze"/><rect x="201" y="200.0" width="172" height="34" rx="17" fill="#B07AA1" opacity="0.95"/><text x="287" y="222.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">~81 steps to goal</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.667;1" dur="1.5s" fill="freeze"/><rect x="385" y="200.0" width="86" height="34" rx="17" fill="#B07AA1" opacity="0.95"/><text x="428" y="222.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">PyTorch</text></g>
+</g>
+</svg>
